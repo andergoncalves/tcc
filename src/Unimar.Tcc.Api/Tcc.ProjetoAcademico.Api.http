@@ -1,0 +1,6 @@
+@Unimar.Tcc.Api_HostAddress = http://localhost:5278
+
+GET {{Unimar.Tcc.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

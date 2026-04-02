@@ -1,0 +1,23 @@
+<Solution>
+  <Folder Name="/01 - API/">
+    <Project Path="src/Unimar.Tcc.Api/Tcc.Api.csproj" Id="4a0e7532-d89c-4170-927f-d4c3632caf43" />
+  </Folder>
+  <Folder Name="/02 - Application Service/">
+    <Project Path="src/Unimar.Tcc.ApplicationService/Unimar.Tcc.ApplicationService.csproj" Id="34a738e3-7085-459a-aef5-1fd13ea0bd3e" />
+  </Folder>
+  <Folder Name="/03 - Domain/">
+    <Project Path="src/Unimar.Tcc.Domain/Unimar.Tcc.Domain.csproj" />
+  </Folder>
+  <Folder Name="/04 - Infra/" />
+  <Folder Name="/04 - Infra/04.1 - Data/">
+    <Project Path="src/Unimar.Tcc.Infra.Data/Unimar.Tcc.Infra.Data.csproj" />
+  </Folder>
+  <Folder Name="/04 - Infra/04.2 - CrossCutting/">
+    <Project Path="src/Unimar.Tcc.Infra.CrossCutting.FluentValidation/Unimar.Tcc.Infra.CrossCutting.FluentValidation.csproj" Id="81bff54c-bada-4dd7-a760-587a0b6e8722" />
+    <Project Path="src/Unimar.Tcc.Infra.CrossCutting.IoC/Unimar.Tcc.Infra.CrossCutting.IoC.csproj" Id="67d4cb59-0c60-4b59-909c-ea99eb738865" />
+    <Project Path="src/Unimar.Tcc.Infra.CrossCutting.MediatoR/Unimar.Tcc.Infra.CrossCutting.MediatoR.csproj" Id="995f1936-abd5-4650-8bd3-0a70f388ec72" />
+    <Project Path="src/Unimar.Tcc.Infra.CrossCutting.NotificationPattern/Unimar.Tcc.Infra.CrossCutting.NotificationPattern.csproj" Id="260ae6ec-b05d-4160-8e18-bc0d80295618" />
+    <Project Path="src/Unimar.Tcc.Infra.CrossCutting.Swagger/Unimar.Tcc.Infra.CrossCutting.Swagger.csproj" Id="00b065b3-0eb3-4c16-8f2c-5c49581d4ca2" />
+    <Project Path="src/Unimar.Tcc.Infra.CrossCutting.ServiceNotification/Unimar.Tcc.Infra.CrossCutting.ServiceNotification.csproj" Id="ccc2925a-a82e-468b-8cf0-a2c64897eb22" />
+  </Folder>
+</Solution>

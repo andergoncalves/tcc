@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+
+*.log
+*.tmp
+*.temp
+
+tcc-pos-f19c8-ccd46e83063e.json
+
